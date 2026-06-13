@@ -1,0 +1,16 @@
+# Python environment
+venv/
+__pycache__/
+*.py[cod]
+
+# Model artifacts
+*.joblib
+*.pkl
+
+# Processed data outputs
+*.csv
+
+# Local OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
